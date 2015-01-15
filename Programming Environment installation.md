@@ -1,5 +1,3 @@
-# Contribute
-
 ## Reminder
 Developped with :  
 * Eclipse Kepler
